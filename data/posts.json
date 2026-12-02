@@ -88,6 +88,21 @@
     "tipo": "donacion"
   },
   {
+    "id": "tg-249594",
+    "shelter": "Peluditos en Aldea Pucela",
+    "shelterUrl": "https://t.me/AldeaPucela/91148",
+    "zone": "Valladolid",
+    "date": "2026-12-01T13:28:03.000Z",
+    "caption": "",
+    "excerpt": "",
+    "image": "img/tg-249594.jpg",
+    "images": [
+      "img/tg-249594.jpg"
+    ],
+    "permalink": "https://t.me/AldeaPucela/91148/249594",
+    "source": "telegram"
+  },
+  {
     "id": "DgZrYTnkQEY",
     "shelter": "Patitas Callejeras",
     "shelterUrl": "https://www.instagram.com/patitascallejerasvalladolid/",
